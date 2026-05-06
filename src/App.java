@@ -22,5 +22,11 @@ public class App {
         for (Person person : personas) {
             System.out.println(person);
         }
+
+        controller.sortPersonsByName(personas);
+        System.out.println("\n------Personas ordenadas por nombre------");
+        for (Person person : personas) {
+            System.out.println(person);
+        }
     }
 }
